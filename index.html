@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cortes Companies | Electrical, Remodeling &amp; Landscaping Experts</title>
+<meta name="description" content="Cortes Companies delivers professional electrical, remodeling, and landscaping services for residential and commercial properties. Licensed, reliable, and free estimates.">
+<meta name="keywords" content="electrical services, home remodeling, landscaping, Cortes Companies, kitchen remodel, bathroom remodel, ceiling fan installation, panel upgrades">
+
+<meta property="og:title" content="Cortes Companies | One Team. Three Expert Services.">
+<meta property="og:description" content="Professional electrical, remodeling, and landscaping solutions that transform homes and businesses with quality craftsmanship.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.pexels.com/photos/4626268/pexels-photo-4626268.jpeg?auto=compress&cs=tinysrgb&w=1200">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Cortes Companies",
+  "description": "Professional electrical, remodeling, and landscaping services for residential and commercial properties.",
+  "telephone": "+1-520-910-9738",
+  "priceRange": "$$",
+  "areaServed": "Residential & Commercial",
+  "sameAs": ["https://www.instagram.com/cortes_companies"],
+  "makesOffer": [
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Electrical Services"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Remodeling Services"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Landscaping Services"}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark">
+    <svg viewBox="0 0 64 64" class="loader-svg">
+      <circle cx="32" cy="32" r="27" class="loader-ring"/>
+      <path d="M32 12 L32 32 L46 42" class="loader-bolt"/>
+    </svg>
+  </div>
+  <div class="loader-text">CORTES <span>COMPANIES</span></div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34"><path d="M20 4 L34 12 V28 L20 36 L6 28 V12 Z" fill="none" stroke="url(#navGrad)" stroke-width="2.4"/><path d="M20 14 L20 26 M14 20 L26 20" stroke="url(#navGrad)" stroke-width="2.4" stroke-linecap="round"/><defs><linearGradient id="navGrad" x1="0" y1="0" x2="40" y2="40"><stop offset="0" stop-color="#C2410C"/><stop offset="1" stop-color="#F59E0B"/></linearGradient></defs></svg>
+      </span>
+      <span class="nav-logo-text">Cortes <em>Companies</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="tel:5209109738" class="nav-phone">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (520) 910-9738
+      </a>
+      <a href="#contact" class="btn btn-primary btn-sm">Get Free Estimate</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services">Services</a>
+  <a href="#process">Process</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#testimonials">Reviews</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+  <a href="tel:5209109738" class="btn btn-outline">Call Now — (520) 910-9738</a>
+  <a href="#contact" class="btn btn-primary">Get Free Estimate</a>
+</div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.pexels.com/photos/4626268/pexels-photo-4626268.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Modern home exterior illuminated at twilight with warm outdoor lighting and landscaping" loading="eager">
+    <div class="hero-scrim"></div>
+    <div class="hero-grain"></div>
+  </div>
+
+  <div class="hero-content">
+    <span class="eyebrow reveal">Electrical &middot; Remodeling &middot; Landscaping</span>
+    <h1 class="hero-title">
+      <span class="reveal">One Team.</span>
+      <span class="reveal" style="--d:1">Three Expert Services.</span>
+    </h1>
+    <p class="hero-sub reveal" style="--d:2">Professional electrical, remodeling, and landscaping solutions that transform homes and businesses with quality craftsmanship.</p>
+
+    <div class="hero-actions reveal" style="--d:3">
+      <a href="#contact" class="btn btn-primary btn-lg">Get FREE Estimate</a>
+      <a href="tel:5209109738" class="btn btn-glass btn-lg">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-cards" id="heroCards">
+    <div class="trust-card reveal-up" style="--d:1">
+      <span class="trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+      <span>Licensed Professionals</span>
+    </div>
+    <div class="trust-card reveal-up" style="--d:2">
+      <span class="trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1m4 0h1M9 13h1m4 0h1"/></svg></span>
+      <span>Residential &amp; Commercial</span>
+    </div>
+    <div class="trust-card reveal-up" style="--d:3">
+      <span class="trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+      <span>Quality Workmanship</span>
+    </div>
+    <div class="trust-card reveal-up" style="--d:4">
+      <span class="trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+      <span>Free Estimates</span>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="about-media-frame">
+        <img src="https://images.pexels.com/photos/7587880/pexels-photo-7587880.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Stylish modern house exterior with a lush green yard, representing a completed Cortes Companies property improvement" loading="lazy">
+      </div>
+      <div class="about-badge">
+        <strong>3</strong>
+        <span>Services.<br>One Trusted Team.</span>
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <span class="eyebrow reveal">About Cortes Companies</span>
+      <h2 class="section-title reveal">Every trade your property needs, under one roof.</h2>
+      <p class="reveal">Most homeowners juggle three different contractors for electrical work, remodeling, and landscaping &mdash; three schedules, three quotes, three points of contact. Cortes Companies replaces that hassle with one trusted team that handles it all.</p>
+      <p class="reveal">From upgraded electrical panels to fully remodeled kitchens and transformed outdoor spaces, our licensed crews bring the same standard of craftsmanship to every job, residential or commercial. You get consistent quality, honest pricing, and a single number to call.</p>
+
+      <div class="stat-row reveal">
+        <div class="stat">
+          <span class="stat-num" data-count="500">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Projects Completed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Specialized Trades</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="100">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Free Estimates</span>
+        </div>
+      </div>
+
+      <a href="#services" class="link-arrow reveal">Explore our services
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES (BENTO) ============ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal">What We Do</span>
+      <h2 class="section-title reveal">Three trades. One standard of craftsmanship.</h2>
+      <p class="section-sub reveal">Every service is backed by licensed professionals, transparent pricing, and a free estimate before any work begins.</p>
+    </div>
+
+    <div class="bento" id="bentoGrid">
+
+      <article class="bento-card bento-lg reveal-up" data-tilt>
+        <img src="https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Electrician working on an opened circuit breaker panel with colorful wires" loading="lazy">
+        <div class="bento-overlay"></div>
+        <div class="bento-body">
+          <span class="bento-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+          <h3>Electrical Services</h3>
+          <p>Repairs, lighting, ceiling fans, panel upgrades, outlets &amp; switches &mdash; done safely and to code.</p>
+          <ul class="bento-tags">
+            <li>Electrical Repairs</li><li>Lighting Installation</li><li>Ceiling Fan Installation</li><li>Panel Upgrades</li><li>Outlet &amp; Switch Installation</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="bento-card bento-sm reveal-up" data-tilt>
+        <img src="https://images.pexels.com/photos/10099318/pexels-photo-10099318.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Sleek modern kitchen remodel with stainless steel appliances and granite countertops" loading="lazy">
+        <div class="bento-overlay"></div>
+        <div class="bento-body">
+          <span class="bento-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg></span>
+          <h3>Kitchen Remodeling</h3>
+          <p>Layouts, cabinetry, counters &amp; finishes built for how you actually cook and gather.</p>
+        </div>
+      </article>
+
+      <article class="bento-card bento-sm reveal-up" data-tilt>
+        <img src="https://images.pexels.com/photos/17069809/pexels-photo-17069809.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Bright modern bathroom remodel with dual sinks and minimalist decor" loading="lazy">
+        <div class="bento-overlay"></div>
+        <div class="bento-body">
+          <span class="bento-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M6 12V5a2 2 0 0 1 2-2h1a2 2 0 0 1 2 2M4 12v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/></svg></span>
+          <h3>Bathroom Remodeling</h3>
+          <p>Spa-inspired vanities, showers &amp; tile work finished to a flawless standard.</p>
+        </div>
+      </article>
+
+      <article class="bento-card bento-md reveal-up" data-tilt>
+        <img src="https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Contractor painting an interior wall with a roller during a home renovation" loading="lazy">
+        <div class="bento-overlay"></div>
+        <div class="bento-body">
+          <span class="bento-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg></span>
+          <h3>Flooring, Drywall &amp; Painting</h3>
+          <p>Complete interior finishing &mdash; flooring, drywall repair, and professional painting.</p>
+        </div>
+      </article>
+
+      <article class="bento-card bento-lg reveal-up" data-tilt>
+        <img src="https://images.pexels.com/photos/30278085/pexels-photo-30278085.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Peaceful landscaped garden with a stone pathway and lush greenery" loading="lazy">
+        <div class="bento-overlay"></div>
+        <div class="bento-body">
+          <span class="bento-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 8-7 8-12a8 8 0 0 0-16 0c0 5 4 9 8 12z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <h3>Landscaping &amp; Outdoor Living</h3>
+          <p>Yard renovations, mulch installation, garden design, lawn maintenance and tree &amp; shrub trimming that elevate curb appeal.</p>
+          <ul class="bento-tags">
+            <li>Yard Renovations</li><li>Mulch Installation</li><li>Garden Design</li><li>Lawn Maintenance</li><li>Tree &amp; Shrub Trimming</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="bento-card bento-sm bento-cta reveal-up" data-tilt>
+        <div class="bento-cta-inner">
+          <span class="bento-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1m4 0h1M9 13h1m4 0h1"/></svg></span>
+          <h3>Commercial &amp; Residential</h3>
+          <p>We service homes and businesses alike, scaled to the property.</p>
+          <a href="#contact" class="link-arrow">Request a quote
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal">Why Cortes Companies</span>
+      <h2 class="section-title reveal">The details that make a project feel effortless.</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-item reveal-up">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+        <h3>Experienced Professionals</h3>
+        <p>Licensed crews with years of hands-on trade experience.</p>
+      </div>
+      <div class="why-item reveal-up">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+        <h3>Reliable Scheduling</h3>
+        <p>We show up on time and keep you updated at every stage.</p>
+      </div>
+      <div class="why-item reveal-up">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <h3>Quality Craftsmanship</h3>
+        <p>Every job finished to a standard we'd want in our own home.</p>
+      </div>
+      <div class="why-item reveal-up">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+        <h3>Transparent Pricing</h3>
+        <p>Clear quotes upfront &mdash; no surprise charges after the work starts.</p>
+      </div>
+      <div class="why-item reveal-up">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></span>
+        <h3>Attention to Detail</h3>
+        <p>The small finishing touches are what separate good from great.</p>
+      </div>
+      <div class="why-item reveal-up">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1m4 0h1M9 13h1m4 0h1"/></svg></span>
+        <h3>Residential &amp; Commercial</h3>
+        <p>Sized right whether it's a single home or a commercial property.</p>
+      </div>
+      <div class="why-item reveal-up">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+        <h3>Free Estimates</h3>
+        <p>Get a no-obligation quote before you commit to anything.</p>
+      </div>
+      <div class="why-item reveal-up">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+        <h3>Customer Satisfaction</h3>
+        <p>Our reviews speak for themselves &mdash; we finish the job right.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal">How It Works</span>
+      <h2 class="section-title reveal">From first call to final walkthrough.</h2>
+    </div>
+
+    <div class="process-track">
+      <div class="process-line" aria-hidden="true"><div class="process-line-fill" id="processFill"></div></div>
+
+      <div class="process-step reveal-up">
+        <div class="process-num">01</div>
+        <h3>Request Estimate</h3>
+        <p>Call, text, or submit our form to tell us about your project.</p>
+      </div>
+      <div class="process-step reveal-up">
+        <div class="process-num">02</div>
+        <h3>Site Inspection</h3>
+        <p>We visit your property to assess the scope in person.</p>
+      </div>
+      <div class="process-step reveal-up">
+        <div class="process-num">03</div>
+        <h3>Planning &amp; Quote</h3>
+        <p>You receive a clear, itemized quote with no hidden fees.</p>
+      </div>
+      <div class="process-step reveal-up">
+        <div class="process-num">04</div>
+        <h3>Professional Installation</h3>
+        <p>Our licensed crew completes the work with care and precision.</p>
+      </div>
+      <div class="process-step reveal-up">
+        <div class="process-num">05</div>
+        <h3>Final Walkthrough</h3>
+        <p>We review every detail with you before calling the job done.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEFORE & AFTER ============ -->
+<section class="before-after" id="beforeafter">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal">Real Transformations</span>
+      <h2 class="section-title reveal">Drag to see the difference.</h2>
+      <p class="section-sub reveal">A look at the kind of transformation Cortes Companies delivers, project after project.</p>
+    </div>
+
+    <div class="ba-tabs" id="baTabs">
+      <button class="ba-tab active" data-ba="0">Kitchen</button>
+      <button class="ba-tab" data-ba="1">Bathroom</button>
+      <button class="ba-tab" data-ba="2">Exterior</button>
+    </div>
+
+    <div class="ba-slider reveal" id="baSlider" data-index="0">
+
+      <div class="ba-pane active" data-pane="0">
+        <div class="ba-compare" data-ba-widget>
+          <img class="ba-before" src="https://images.pexels.com/photos/11018266/pexels-photo-11018266.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Kitchen before remodeling with simple white cabinetry">
+          <div class="ba-after-wrap">
+            <img class="ba-after" src="https://images.pexels.com/photos/10099318/pexels-photo-10099318.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Kitchen after remodeling with granite countertops and stainless appliances">
+          </div>
+          <div class="ba-handle"><span></span></div>
+          <span class="ba-label ba-label-before">Before</span>
+          <span class="ba-label ba-label-after">After</span>
+        </div>
+      </div>
+
+      <div class="ba-pane" data-pane="1">
+        <div class="ba-compare" data-ba-widget>
+          <img class="ba-before" src="https://images.pexels.com/photos/6267636/pexels-photo-6267636.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Bathroom before renovation">
+          <div class="ba-after-wrap">
+            <img class="ba-after" src="https://images.pexels.com/photos/17069809/pexels-photo-17069809.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Bathroom after renovation with dual vanity">
+          </div>
+          <div class="ba-handle"><span></span></div>
+          <span class="ba-label ba-label-before">Before</span>
+          <span class="ba-label ba-label-after">After</span>
+        </div>
+      </div>
+
+      <div class="ba-pane" data-pane="2">
+        <div class="ba-compare" data-ba-widget>
+          <img class="ba-before" src="https://images.pexels.com/photos/4626239/pexels-photo-4626239.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Home exterior before landscaping in daylight">
+          <div class="ba-after-wrap">
+            <img class="ba-after" src="https://images.pexels.com/photos/4626268/pexels-photo-4626268.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Home exterior after landscaping, illuminated at twilight">
+          </div>
+          <div class="ba-handle"><span></span></div>
+          <span class="ba-label ba-label-before">Before</span>
+          <span class="ba-label ba-label-after">After</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECT GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal">Our Work</span>
+      <h2 class="section-title reveal">A closer look at recent projects.</h2>
+    </div>
+
+    <div class="gallery-filters" id="galleryFilters">
+      <button class="gf-btn active" data-filter="all">All</button>
+      <button class="gf-btn" data-filter="electrical">Electrical</button>
+      <button class="gf-btn" data-filter="kitchen">Kitchen</button>
+      <button class="gf-btn" data-filter="bathroom">Bathroom</button>
+      <button class="gf-btn" data-filter="landscaping">Landscaping</button>
+      <button class="gf-btn" data-filter="outdoor">Outdoor Living</button>
+      <button class="gf-btn" data-filter="lighting">Lighting</button>
+      <button class="gf-btn" data-filter="exterior">Exterior</button>
+    </div>
+
+    <div class="masonry" id="masonryGrid">
+      <figure class="gitem" data-cat="electrical"><img src="https://images.pexels.com/photos/17842832/pexels-photo-17842832.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Electrician working on outdoor fuse box panel" loading="lazy"><figcaption>Panel Upgrade</figcaption></figure>
+
+      <figure class="gitem" data-cat="kitchen"><img src="https://images.pexels.com/photos/37760275/pexels-photo-37760275.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bright modern kitchen remodel with granite countertops" loading="lazy"><figcaption>Kitchen Remodel</figcaption></figure>
+
+      <figure class="gitem" data-cat="bathroom"><img src="https://images.pexels.com/photos/17240678/pexels-photo-17240678.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Chic bathroom remodel with double vanity" loading="lazy"><figcaption>Bathroom Remodel</figcaption></figure>
+
+      <figure class="gitem gitem-tall" data-cat="landscaping"><img src="https://images.pexels.com/photos/30278105/pexels-photo-30278105.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern cottage surrounded by vibrant landscaped garden" loading="lazy"><figcaption>Yard Renovation</figcaption></figure>
+
+      <figure class="gitem" data-cat="lighting"><img src="https://images.pexels.com/photos/4626277/pexels-photo-4626277.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern home with glowing outdoor lighting near walkway at sunset" loading="lazy"><figcaption>Outdoor Lighting</figcaption></figure>
+
+      <figure class="gitem gitem-tall" data-cat="exterior"><img src="https://images.pexels.com/photos/37064587/pexels-photo-37064587.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern home exterior with lush landscaping under blue sky" loading="lazy"><figcaption>Exterior Improvement</figcaption></figure>
+
+      <figure class="gitem" data-cat="outdoor"><img src="https://images.pexels.com/photos/5524237/pexels-photo-5524237.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Home exterior with string lights illuminating a twilight patio" loading="lazy"><figcaption>Outdoor Living</figcaption></figure>
+
+      <figure class="gitem" data-cat="electrical"><img src="https://images.pexels.com/photos/21812146/pexels-photo-21812146.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Electrician inspecting a control panel" loading="lazy"><figcaption>Electrical Inspection</figcaption></figure>
+
+      <figure class="gitem" data-cat="kitchen"><img src="https://images.pexels.com/photos/18041818/pexels-photo-18041818.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Spacious kitchen with marble island and stainless appliances" loading="lazy"><figcaption>Kitchen Island</figcaption></figure>
+
+      <figure class="gitem gitem-tall" data-cat="bathroom"><img src="https://images.pexels.com/photos/7028071/pexels-photo-7028071.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Clean modern bathroom with black cabinetry and large mirror" loading="lazy"><figcaption>Bathroom Vanity</figcaption></figure>
+
+      <figure class="gitem" data-cat="landscaping"><img src="https://images.pexels.com/photos/16941306/pexels-photo-16941306.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tranquil garden pathway lined with trees and shrubs" loading="lazy"><figcaption>Garden Design</figcaption></figure>
+
+      <figure class="gitem" data-cat="exterior"><img src="https://images.pexels.com/photos/12458357/pexels-photo-12458357.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Stylish modern two-story home exterior" loading="lazy"><figcaption>Curb Appeal</figcaption></figure>
+
+      <figure class="gitem" data-cat="outdoor"><img src="https://images.pexels.com/photos/8112856/pexels-photo-8112856.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern home exterior with gravel pathway at twilight" loading="lazy"><figcaption>Outdoor Living Space</figcaption></figure>
+
+      <figure class="gitem gitem-tall" data-cat="lighting"><img src="https://images.pexels.com/photos/4626268/pexels-photo-4626268.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Home facade illuminated by warm architectural lighting at dusk" loading="lazy"><figcaption>Architectural Lighting</figcaption></figure>
+
+      <figure class="gitem" data-cat="bathroom"><img src="https://images.pexels.com/photos/6267636/pexels-photo-6267636.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Spacious modern bathroom with double sink and bathtub" loading="lazy"><figcaption>Spa Bathroom</figcaption></figure>
+
+      <figure class="gitem" data-cat="kitchen"><img src="https://images.pexels.com/photos/36777882/pexels-photo-36777882.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Stylish white kitchen with marble island and pendant lighting" loading="lazy"><figcaption>Pendant Lighting</figcaption></figure>
+
+      <figure class="gitem" data-cat="landscaping"><img src="https://images.pexels.com/photos/7587880/pexels-photo-7587880.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern house with a lush green front yard" loading="lazy"><figcaption>Lawn Care</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Previous">&#10094;</button>
+  <img src="" alt="" id="lbImage">
+  <button class="lb-next" id="lbNext" aria-label="Next">&#10095;</button>
+  <div class="lb-caption" id="lbCaption"></div>
+</div>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal light">Client Reviews</span>
+      <h2 class="section-title reveal light">Trusted by homeowners &amp; businesses alike.</h2>
+    </div>
+
+    <div class="t-track" id="tTrack">
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>&ldquo;Cortes Companies rewired our entire panel and installed new lighting throughout the house. Professional, on time, and the pricing was exactly what they quoted.&rdquo;</p>
+        <div class="t-person">
+          <img src="https://images.pexels.com/photos/12871449/pexels-photo-12871449.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Portrait of David R., Cortes Companies client" loading="lazy">
+          <div><strong>David R.</strong><span>Electrical Panel Upgrade</span></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>&ldquo;Our kitchen remodel exceeded expectations. The crew was clean, respectful of our home, and the craftsmanship on the cabinetry is beautiful.&rdquo;</p>
+        <div class="t-person">
+          <img src="https://images.pexels.com/photos/3791554/pexels-photo-3791554.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Portrait of Maria S., Cortes Companies client" loading="lazy">
+          <div><strong>Maria S.</strong><span>Kitchen Remodel</span></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>&ldquo;They transformed our backyard completely &mdash; new landscaping, mulch beds, and outdoor lighting. It feels like a completely different property.&rdquo;</p>
+        <div class="t-person">
+          <img src="https://images.pexels.com/photos/6670986/pexels-photo-6670986.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Portrait of James T., Cortes Companies client" loading="lazy">
+          <div><strong>James T.</strong><span>Landscaping &amp; Lighting</span></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>&ldquo;Free estimate was thorough and honest &mdash; no upselling. The bathroom remodel was finished ahead of schedule and looks incredible.&rdquo;</p>
+        <div class="t-person">
+          <img src="https://images.pexels.com/photos/4906289/pexels-photo-4906289.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Portrait of Angela P., Cortes Companies client" loading="lazy">
+          <div><strong>Angela P.</strong><span>Bathroom Remodel</span></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>&ldquo;We manage a small commercial property and Cortes handled our electrical and exterior repairs quickly with zero disruption to tenants.&rdquo;</p>
+        <div class="t-person">
+          <img src="https://images.pexels.com/photos/18809829/pexels-photo-18809829.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Portrait of Linda K., Cortes Companies commercial client" loading="lazy">
+          <div><strong>Linda K.</strong><span>Commercial Property</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-dots" id="tDots"></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="container faq-grid">
+    <div class="faq-intro">
+      <span class="eyebrow reveal">Questions</span>
+      <h2 class="section-title reveal">Frequently asked questions.</h2>
+      <p class="reveal">Don't see your question here? Give us a call at <a href="tel:5209109738">(520) 910-9738</a> and we'll walk you through it.</p>
+    </div>
+
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q">Are your electricians licensed?<span class="faq-plus"></span></button>
+        <div class="faq-a"><p>Yes. All electrical work is performed by licensed professionals following local code requirements, whether it's a repair, panel upgrade, or new installation.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How long does a typical kitchen or bathroom remodel take?<span class="faq-plus"></span></button>
+        <div class="faq-a"><p>Timelines vary with scope, but most bathroom remodels run 1&ndash;2 weeks and kitchen remodels 2&ndash;4 weeks. You'll receive a specific timeline as part of your quote.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do you offer landscaping maintenance plans, or just one-time projects?<span class="faq-plus"></span></button>
+        <div class="faq-a"><p>Both. We handle one-time yard renovations and garden design as well as recurring lawn maintenance and tree &amp; shrub trimming.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What areas do you service?</button>
+        <div class="faq-a"><p>We serve residential and commercial properties throughout the region. Contact us with your address and we'll confirm availability right away.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is the estimate really free?<span class="faq-plus"></span></button>
+        <div class="faq-a"><p>Yes &mdash; every estimate is completely free with no obligation. We'll inspect the site, walk through your goals, and provide an itemized quote.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How do I schedule a project?<span class="faq-plus"></span></button>
+        <div class="faq-a"><p>Call (520) 910-9738 or fill out the contact form below. We'll respond promptly to schedule your free site inspection.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <span class="eyebrow">Get In Touch</span>
+      <h2 class="section-title">Let's start your free estimate.</h2>
+      <p>Tell us about your project and we'll get back to you promptly to schedule a site visit.</p>
+
+      <div class="contact-detail">
+        <span class="ci-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <div><strong>Phone</strong><a href="tel:5209109738">(520) 910-9738</a></div>
+      </div>
+      <div class="contact-detail">
+        <span class="ci-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></span>
+        <div><strong>Instagram</strong><a href="https://instagram.com/cortes_companies" target="_blank" rel="noopener">@cortes_companies</a></div>
+      </div>
+      <div class="contact-detail">
+        <span class="ci-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+        <div>
+          <strong>Business Hours</strong>
+          <span class="hours">Mon&ndash;Fri: 7:00 AM &ndash; 6:00 PM</span>
+          <span class="hours">Saturday: 8:00 AM &ndash; 3:00 PM</span>
+          <span class="hours">Sunday: Closed</span>
+        </div>
+      </div>
+
+      <div class="map-wrap">
+        <iframe title="Cortes Companies service area map" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-111.05%2C32.15%2C-110.85%2C32.35&layer=mapnik" style="border:0" width="100%" height="220"></iframe>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm" novalidate>
+      <h3>Request Your Free Estimate</h3>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="fname">Full Name</label>
+          <input type="text" id="fname" name="fname" required>
+          <span class="form-error">Please enter your name.</span>
+        </div>
+        <div class="form-field">
+          <label for="fphone">Phone Number</label>
+          <input type="tel" id="fphone" name="fphone" required>
+          <span class="form-error">Please enter a valid phone number.</span>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="femail">Email Address</label>
+        <input type="email" id="femail" name="femail" required>
+        <span class="form-error">Please enter a valid email.</span>
+      </div>
+
+      <div class="form-field">
+        <label for="fservice">Service Needed</label>
+        <select id="fservice" name="fservice" required>
+          <option value="" disabled selected>Select a service</option>
+          <option>Electrical</option>
+          <option>Remodeling</option>
+          <option>Landscaping</option>
+          <option>Multiple Services</option>
+        </select>
+        <span class="form-error">Please select a service.</span>
+      </div>
+
+      <div class="form-field">
+        <label for="fmessage">Project Details</label>
+        <textarea id="fmessage" name="fmessage" rows="4" required></textarea>
+        <span class="form-error">Please tell us a bit about your project.</span>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-lg btn-block">Get FREE Estimate</button>
+      <p class="form-success" id="formSuccess">Thanks! Your request has been received &mdash; we'll be in touch shortly.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <span class="nav-logo-text light">Cortes <em>Companies</em></span>
+      <p>Electrical, remodeling, and landscaping services for residential and commercial properties &mdash; delivered by one trusted team.</p>
+      <a href="https://instagram.com/cortes_companies" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg>
+      </a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#services">Electrical</a>
+      <a href="#services">Remodeling</a>
+      <a href="#services">Landscaping</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:5209109738">(520) 910-9738</a>
+      <a href="https://instagram.com/cortes_companies" target="_blank" rel="noopener">@cortes_companies</a>
+      <span class="hours">Mon&ndash;Fri 7AM&ndash;6PM</span>
+      <span class="hours">Sat 8AM&ndash;3PM</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span id="year"></span> Cortes Companies. All rights reserved.</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
